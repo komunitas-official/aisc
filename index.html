@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>AISC - Welcome</title>
+<style>
+  body { margin:0; background:#000; color:white; font-family:Segoe UI; overflow:hidden; }
+  /* Animasi nebula + bintang premium */
+  .bg { position:fixed; width:100%; height:100%; 
+    background: radial-gradient(ellipse at center, #1a0033 0%, #000 70%);
+  }
+  .stars { position:absolute; width:100%; height:100%; 
+    background-image: radial-gradient(2px 2px at 20px 30px, white, transparent),
+    radial-gradient(2px 2px at 40px 70px, rgba(255,255,255,0.8), transparent);
+    background-size: 100px 100px; animation: twinkle 5s infinite;
+  }
+  @keyframes twinkle { 0%,100%{opacity:1} 50%{opacity:0.3} }
+  .welcome-box { position:relative; z-index:10; max-width:400px; margin:100px auto; 
+    background:rgba(255,255,255,0.05); backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,0.2); border-radius:20px; padding:30px;
+    box-shadow:0 0 40px rgba(100,100,255,0.3);
+  }
+  input, button { width:100%; padding:12px; margin:8px 0; border-radius:10px; border:none; }
+  button { background:linear-gradient(90deg, #6366f1, #8b5cf6); color:white; font-weight:bold; cursor:pointer; }
+</style>
+</head>
+<body>
+<div class="bg"><div class="stars"></div></div>
+<div class="welcome-box">
+  <h2>Selamat Datang di</h2>
+  <h1>AISC<br>Astronomical Investigation Study Community</h1>
+  <input type="text" placeholder="Username Komunitas" required>
+  <input type="password" placeholder="Password Komunitas" required>
+  <button>Masuk Komunitas</button>
+  <a href="https://chat.whatsapp.com/E8i86WIjgRR8tTtFQwl8Qd?s=cl&p=a&mlu=4" target="_blank">
+    <button style="background:linear-gradient(90deg,#25D366,#128C7E)">Join Grup WA</button>
+  </a>
+</div>
+</body>
+</html>
